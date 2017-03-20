@@ -1,5 +1,5 @@
 Measures
 
 * General Category
- ** TemplateMeasure
+ 1. TemplateMeasure
 
