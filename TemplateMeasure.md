@@ -15,5 +15,5 @@ Template of Project which must be used for each measures implementations.
 
 
 ## Algorithmes
-Description of Algorithmes / Inovations used to calculate the measure. Must be fill for non legacy measures
+Description of Algorithmes / Innovations used to calculate the measure. Must be filled for non legacy measures
 
