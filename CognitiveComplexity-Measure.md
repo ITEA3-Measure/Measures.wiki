@@ -1,7 +1,7 @@
 ## Overview
 This measure computes the cognitive weight of a Java Architecture. The cognitive weight represents the complexity of a code architecture in terms of maintainability and code understanding.
 
-[![MeasureDiagram1.png](https://s27.postimg.org/ieyyyxhj7/Measure_Diagram1.png)](https://postimg.org/image/4y20g277j/)
+Complexity.png](https://s30.postimg.org/az7u2yr69/Cognitive_Complexity.png)](https://postimg.org/image/72ui6z66l/)
 
 ## Measure Architecture
 ### Type : Direct Measure
