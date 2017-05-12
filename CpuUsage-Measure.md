@@ -5,7 +5,7 @@ This measure computes the CPU usage by the execution of the JVM and by the whole
 ## Measure Architecture
 ### Type : Direct Measure
 ### Data Model
-* value : Integer
+* value : {Double,Double}
 
 ### Scope
 No property
