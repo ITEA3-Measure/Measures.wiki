@@ -4,7 +4,7 @@ This measure computes the memory usage of the heap, memory reserved for the obje
 ## Measure Architecture
 ### Type : Direct Measure
 ### Data Model
-* value : Integer
+* value : {Long,Long}
 
 ### Scope
 No property
