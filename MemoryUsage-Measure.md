@@ -1,6 +1,6 @@
 ## Overview
 This measure computes the memory usage of the heap, memory reserved for the objects allocation by the JVM and the memory usage used by the JVM for its execution (the heap memory excluded).
-[![MemoryUsage.png](https://s9.postimg.org/ad02lg15r/Memory_Usage.png)](https://postimg.org/image/g16dcc5i3/)
+[![MemoryUsage.png](https://s24.postimg.org/vqgyidc2d/Memory_Usage.png)](https://postimg.org/image/6kg0bjas1/)
 ## Measure Architecture
 ### Type : Direct Measure
 ### Data Model
