@@ -1,7 +1,7 @@
 ## Overview
 This measure computes the CPU usage by the execution of the JVM and by the whole system which execute the JVM.
 
-[![CpuUsage.png](https://s17.postimg.org/8abw0x533/Cpu_Usage.png)](https://postimg.org/image/8n3a73ncr/)
+[![CpuUsage.png](https://s8.postimg.org/5hoed7u4l/Cpu_Usage.png)](https://postimg.org/image/91ac30wu9/)
 ## Measure Architecture
 ### Type : Direct Measure
 ### Data Model
