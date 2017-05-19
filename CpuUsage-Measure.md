@@ -9,11 +9,11 @@ This measure computes the CPU usage by the execution of the JVM and by the whole
 
 ### Scope
 No property
-### Depenpendency
+### Dependency
 No dependency
 
 
-## Algorithmes
+## Algorithms
 The implementation of that measure uses the library OperatingSystemMxBean to return the CPU usages of the JVM execution and of the entire system executing the JVM. It returns two Double corresponding to the both types of CPU usage computed. Those results are either between 0.0 and 1.0 or a negative value if the CPU usage is not available.
 
 ### Execution result
