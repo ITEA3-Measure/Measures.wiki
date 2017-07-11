@@ -1,1 +1,1 @@
-[Test](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/Bugs_SonarCube4.5/Measure%20diagram.png)
+![Test](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/Bugs_SonarCube4.5/Measure%20diagram.png)
