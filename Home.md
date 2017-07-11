@@ -22,7 +22,6 @@
 1. [CommentLines_SonarCube4.5](https://github.com/ITEA3-Measure/Measures/wiki/CommentLines_SonarCube4.5)
 1. [CommentedOutLOC_SonarCube4.5](https://github.com/ITEA3-Measure/Measures/wiki/CommentedOutLOC_SonarCube4.5)
 1. [CommentsPercent_SonarCube4.5](https://github.com/ITEA3-Measure/Measures/wiki/CommentsPercent_SonarCube4.5)
-1. [Common](https://github.com/ITEA3-Measure/Measures/wiki/Common)
 1. [Complexity_SonarCube4.5](https://github.com/ITEA3-Measure/Measures/wiki/Complexity_SonarCube4.5)
 1. [ConfirmedIssues_SonarCube4.5](https://github.com/ITEA3-Measure/Measures/wiki/ConfirmedIssues_SonarCube4.5)
 1. [Directories_SonarCube4.5](https://github.com/ITEA3-Measure/Measures/wiki/Directories_SonarCube4.5)
