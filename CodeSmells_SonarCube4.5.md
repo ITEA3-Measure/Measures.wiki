@@ -1,6 +1,6 @@
 ## Overview
 Number of code smells.
-![MeasureDiagram](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/CodeSmells_SonarCube4.5/MeasureDiagram.png
+![MeasureDiagram](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/CodeSmells_SonarCube4.5)/MeasureDiagram.png
 ## Measure Architecture
 ### Measure Type DirectMeasure
 ### Scope : SonarCube
