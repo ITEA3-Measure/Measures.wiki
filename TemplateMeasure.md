@@ -4,14 +4,24 @@ Template of Project which must be used for each measures implementations.
 [![MeasureDiagram1.png](https://s27.postimg.org/ieyyyxhj7/Measure_Diagram1.png)](https://postimg.org/image/4y20g277j/)
 ## Measure Architecture
 ### Type : Direct Measure
-### Data Model
-* value : Integer
 
 ### Scope
-* Property1 : eescription of the property
-### Depenpendency
-* Measure [role] : description of the dependency
+Value|Type|Default|Description
+-----|----|-------|----
+Property1 |Integer|10 |Description of the property
 
+### Depenpendency
+
+Required Measure|Role|Description
+-----|----|-----------
+Measure |role| description of the dependency
+
+
+### Data Model
+
+Value|Type|Description
+-----|----|-----------
+value|Integer| Description
 
 
 ## Algorithmes
