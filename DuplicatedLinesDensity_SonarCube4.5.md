@@ -1,6 +1,7 @@
 ## Overview
 Density of duplication = Duplicated lines / Lines * 100
-![MeasureDiagram](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/DuplicatedLinesDensity_SonarCube4.5/MeasureDiagram.png
+
+![MeasureDiagram](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/DuplicatedLinesDensity_SonarCube4.5/MeasureDiagram.png)
 ## Measure Architecture
 ### Measure Type DirectMeasure
 ### Scope : SonarCube
