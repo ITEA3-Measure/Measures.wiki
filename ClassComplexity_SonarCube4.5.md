@@ -1,16 +1,17 @@
 ## Overview
-
-
-[![ClassComplexity_SonarCube4.5.png]()]
+Average complexity by class.
+![MeasureDiagram](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/ClassComplexity_SonarCube4.5/MeasureDiagram.png
 ## Measure Architecture
-### Type : Direct Measure
-### Data Model
-* value : Double
-* postDate ...
-
-### Scope
-* Property1 : eescription of the property
-
-## Algorithmes
-Description of Algorithmes / Innovations used to calculate the measure. Must be filled for non legacy measures
-
+### Measure Type DirectMeasure
+### Scope : SonarCube
+Value|Type|Default|Description
+-----|----|-------|-----------
+ServerURL|string||
+Login|string||
+Password|string||
+ProjectKey|string||
+### Data Model : Numeric
+Value|Type|Description
+-----|----|-----------
+value|double|Value of measurement.
+postDate|date|Date of  measurement collect.
