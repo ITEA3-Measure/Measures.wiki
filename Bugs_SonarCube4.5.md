@@ -1,0 +1,1 @@
+[Test](https://github.com/ITEA3-Measure/Measures/blob/master/Bugs_SonarCube4.5/Measure%20diagram.png)
