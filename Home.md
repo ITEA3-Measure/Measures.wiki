@@ -3,7 +3,7 @@
 [Documentation Template](https://github.com/ITEA3-Measure/Measures/wiki/TemplateMeasure)
 
 # General Category
-1. [CognitiveComplexity Measure](https://github.com/ITEA3-Measure/Measures/wiki/ClassComplexity-Measure)
+1. [ClassComplexity Measure](https://github.com/ITEA3-Measure/Measures/wiki/ClassComplexity-Measure)
 1. [CpuUsage Measure](https://github.com/ITEA3-Measure/Measures/wiki/CpuUsage-Measure)
 1. [MemoryUsage Measure](https://github.com/ITEA3-Measure/Measures/wiki/MemoryUsage-Measure)
 
