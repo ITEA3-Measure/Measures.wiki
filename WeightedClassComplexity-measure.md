@@ -1,7 +1,7 @@
 ## Overview
-This measure computes the cognitive weight of a Java Architecture. The cognitive weight represents the complexity of a code architecture in terms of maintainability and code understanding.
+The Weighted Class Complexity (WCC) metric measures the quality of code design and its maintainability. This metric is based on CC and adds the cognitive weights of attributes of each class to compute the cognitive weight of a class. Then to compute the full code weight, WCC adds the weight of each class. 
 
-[![CognitiveComplexity.png](https://s30.postimg.org/az7u2yr69/Cognitive_Complexity.png)](https://postimg.org/image/72ui6z66l/)
+[![WCC.png](https://s26.postimg.org/d2nydl54p/WCC.png)](https://postimg.org/image/8gru58jlh/)
 
 ## Measure Architecture
 ### Type : Direct Measure
@@ -13,7 +13,7 @@ This measure computes the cognitive weight of a Java Architecture. The cognitive
 * Property2 : The login of the SVN repository
 * Property3 : The password associated to the login
 ### Depenpendency
-No dependency
+ClassComplexity metric
 
 
 ## Algorithmes
