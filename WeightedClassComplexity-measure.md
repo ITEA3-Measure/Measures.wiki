@@ -1,5 +1,5 @@
 ## Overview
-The Weighted Class Complexity (WCC) metric measures the quality of code design and its maintainability. This metric is based on CC and adds the cognitive weights of attributes of each class to compute the cognitive weight of a class. Then to compute the full code weight, WCC adds the weight of each class. 
+The Weighted Class Complexity (WCC) metric measures the quality of code design and its maintainability. This metric is based on the ClassComplexity (CC) metric. WCC computes the cognitive weight of a java code architecture by adding the cognitive weights of attributes of each class to the cognitive weight of the methods computed by CC. 
 
 [![WCC.png](https://s26.postimg.org/d2nydl54p/WCC.png)](https://postimg.org/image/8gru58jlh/)
 
@@ -16,8 +16,8 @@ The Weighted Class Complexity (WCC) metric measures the quality of code design a
 ClassComplexity metric
 
 ## Algorithmes
-The implementation of that measure computes the cognitive weight of a Java project by adding the sum of the cognitive weight of each attribute of each class to the cognitive weight of the classComplexity measure result (sum of the cognitive weight of each method of each class).
-In order to compute the cognitive weight of an attribute, we focus on the type of the attribute. As shown in the pseudocode below, each type is associated with a weight (a number) and thus all these weights are summed. Therefore, we add the weights of all attributes to have the attributes cognitive weight of a class. finally, the attributes weight is summed with the cognitive weight of the methods computing by the ClassComplexity measure.
+The implementation of that measure computes the cognitive weight of a Java project by adding the sum of the cognitive weight of each attribute of each class to the cognitive weight of the CC measure result (sum of the cognitive weight of each method of each class).
+In order to compute the cognitive weight of an attribute, we focus on the type of attributes. As shown in the pseudocode below, each type is associated with a weight (a number) and thus all these weights are summed. Therefore, we add the weights of all attributes to have the attributes cognitive weight of a class. finally, the attributes weight is summed with the cognitive weight of the methods computing by the ClassComplexity measure.
 
 ```
 AttributeCognitiveWeight(attributes attSet, integer weight): 
@@ -40,4 +40,4 @@ AttributeCognitiveWeight(attributes attSet, integer weight):
 End
 ```
 ### Execution result
-The result of the WeightedClassComplexity measure is the number representing the cognitive weight of the project, in other terms, it returns the sum of the weight of each attribute of each class and add to this weight the result of the classComplexitymeasure of the project provided as the scope parameter. 
+The result of the WeightedClassComplexity measure is the number representing the cognitive weight of the project, in other terms, it returns the sum of the cognitive weight of each attribute and each method of each class of the project provided as the scope parameter. 
