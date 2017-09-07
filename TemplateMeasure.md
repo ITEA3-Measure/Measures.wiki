@@ -10,7 +10,7 @@ Value|Type|Default|Description
 -----|----|-------|----
 Property1 |Integer|10 |Description of the property
 
-### Depenpendency
+### Dependency
 
 Required Measure|Role|Description
 -----|----|-----------
@@ -25,5 +25,5 @@ value|Integer| Description
 
 
 ## Algorithmes
-Description of Algorithmes / Innovations used to calculate the measure. Must be filled for non legacy measures
+Description of algorithms used to calculate the measure. Must be filled for non-legacy measures
 
