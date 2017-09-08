@@ -24,6 +24,6 @@ Value|Type|Description
 value|Integer| Description
 
 
-## Algorithmes
+## Algorithms
 Description of algorithms used to calculate the measure. Must be filled for non-legacy measures
 
