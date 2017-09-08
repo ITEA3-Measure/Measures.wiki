@@ -16,7 +16,7 @@ This measure computes the cognitive weight of a Java Architecture. The cognitive
 No dependency
 
 
-## Algorithmes
+## Algorithms
 The implementation of that measure computes the cognitive weight of a Java project by adding the cognitive weight of each method of each class.
 In order to compute the cognitive weight of a method, we focus on the nested level of conditional statements/blocks (if-then-else) and the for and foreach loops. As shown in the pseudocode below, each level is associated with a weight (a number) and thus all these weights are summed. Therefore, we add the weights of all methods to have the cognitive weight of a class.
 
