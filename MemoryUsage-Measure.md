@@ -12,7 +12,7 @@ No property
 No dependency
 
 
-## Algorithmes
+## Algorithms
 The implementation of that measure uses the library MemoryMxBean to return the memories usages for the JVM execution. It returns two Long corresponding to the amount of the different memories used in bytes.
 ### Execution result
 The result of the MemoryUsage measure is represented by two numbers associated of the type of memory usage computed (the Heap and the JVM).
