@@ -94,7 +94,7 @@
 1. [UnitTestSuccessDensityPercent_SonarCube4.5](https://github.com/ITEA3-Measure/Measures/wiki/UnitTestSuccessDensityPercent_SonarCube4.5)
 
 # Metrics for the Production phase
-1.[MMT-Annomalies](https://github.com/ITEA3-Measure/Measures/wiki/MMT-Annomalies)
+1. [MMT-Annomalies](https://github.com/ITEA3-Measure/Measures/wiki/MMT-Annomalies)
 
 
 
