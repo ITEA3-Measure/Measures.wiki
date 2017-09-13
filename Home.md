@@ -96,6 +96,7 @@
 # Metrics for the Production phase
 1. [MMT-Anomalies](https://github.com/ITEA3-Measure/Measures/wiki/MMT-Anomalies)
 1. [MMT-AppRespTime](https://github.com/ITEA3-Measure/Measures/wiki/MMT-AppRespTime)
+1. [MMT-ConnectedDevices](https://github.com/ITEA3-Measure/Measures/wiki/MMT-ConnectedDevices)
 
 
 
