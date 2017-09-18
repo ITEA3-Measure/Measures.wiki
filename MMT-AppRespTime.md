@@ -13,8 +13,6 @@ mmtdbportname |Integer| 27017 |Port on the MMT database host to connect the plug
 
 
 ### Data Model
-???
-
 Value|Type|Description
 -----|----|-----------
 value|Double| The average response time of the flows in the last 60 seconds.
