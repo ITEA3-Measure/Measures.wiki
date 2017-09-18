@@ -1,7 +1,7 @@
 ## Overview
 Using its Deep Packet Inspection Engine, MMT is capable of detecting the IPs of each flow in the network. This plugin assumes each user is associated with a single IP, therefore it computes the number of unique users as the number of connected IPs in the last completed minutes.
 
-[![MeasureDiagram1.png](https://s27.postimg.org/ieyyyxhj7/Measure_Diagram1.png)](https://postimg.org/image/4y20g277j/)
+[![MMT-diagram.png](https://s26.postimg.org/5bd43find/MMT-diagram.png)](https://postimg.org/image/7362yc205/)
 ## Measure Architecture
 ### Type : Direct Measure
 
@@ -12,12 +12,12 @@ mmtdbhostname |String|localhost|Name of the host where the MMT database is hoste
 mmtdbportname |Integer| 27017 |Port on the MMT database host to connect the plugin.
 
 
-### Data Model
-???
-
+### Data Model 
 Value|Type|Description
 -----|----|-----------
-value|Integer| Description
+value|Integer| The number of connected users (as number of different IPs) connected to the network in the last 60 seconds.
+totalUsers|Integer| The number of connected users (as number of different IPs) connected to the network in the last 60 seconds.
+IPList|String| The list of connected users (as a list of different IPs) connected to the network in the last 60 seconds.
 
 
 ## Algorithms
