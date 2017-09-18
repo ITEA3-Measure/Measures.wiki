@@ -1,7 +1,7 @@
 ## Overview
 MMT has the capability of classify the flows depending on the protocol or application they carry. This plugin will compute the number of unique protocols detected by MMT, using the aggregation framework of MongoDB.
 
-[![MeasureDiagram1.png](https://s27.postimg.org/ieyyyxhj7/Measure_Diagram1.png)](https://postimg.org/image/4y20g277j/)
+[![MMT-diagram.png](https://s26.postimg.org/5bd43find/MMT-diagram.png)](https://postimg.org/image/7362yc205/)
 ## Measure Architecture
 ### Type : Direct Measure
 
@@ -13,11 +13,11 @@ mmtdbportname |Integer| 27017 |Port on the MMT database host to connect the plug
 
 
 ### Data Model
-???
-
 Value|Type|Description
 -----|----|-----------
-value|Integer| Description
+value|Integer| The number of different protocols detected in network flows by MMT in the last 60 seconds.
+totalProtocolsmeasure|Integer| The number of different protocols detected in network flows by MMT in the last 60 seconds.
+protocols|String| The list of different protocols detected in network flows by MMT in the last 60 seconds.
 
 
 ## Algorithms
