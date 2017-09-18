@@ -13,11 +13,10 @@ mmtdbportname |Integer| 27017 |Port on the MMT database host to connect the plug
 
 
 ### Data Model
-???
 
 Value|Type|Description
 -----|----|-----------
-value|Integer| Description
+value|Integer| The number of anomalies detected by MMT.
 
 
 ## Algorithms
