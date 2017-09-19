@@ -1,7 +1,7 @@
 ## Overview
 This plugins determined the number of connected countries as seen by MMT during the last minute. This plugin is capable of including either the countries corresponding to the source or the destination IPs by using the scope variable described below. Only one of these variables must be set to true, depending on the network configuration (and context) where the MMT Probe was deployed. If none or both of this scope variables are set to true, the behaviour of the plugin is undefined
 
-[![MMT-diagram.png](https://s26.postimg.org/5bd43find/MMT-diagram.png)](https://postimg.org/image/7362yc205/)
+[![MMT-diagram-int-int-str.png](https://s26.postimg.org/6l60dn5pl/MMT-diagram-int-int-str.png)](https://postimg.org/image/nygasi10l/)
 ## Measure Architecture
 ### Type : Direct Measure
 
