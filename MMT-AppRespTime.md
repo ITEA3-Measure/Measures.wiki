@@ -1,8 +1,7 @@
 ## Overview
 This plugins computes the Application Response Time as computed by the MMT. This tool computes this value as the time (in milliseconds) between the first packet from client to server, and the last packet from server to client. The plugin will rely on the aggregation framework of MongoDD to compute the average Response Time of the flows in the last completed minute.
 
-[![MMT-diagram-doub-doub.png](https://s26.postimg.org/5vimnjfs9/MMT-diagram-doub-doub.png)
-(https://postimg.org/image/3qy9mge5h/)
+[![MMT-diagram-doub-doub.png](https://s26.postimg.org/5vimnjfs9/MMT-diagram-doub-doub.png)](https://postimg.org/image/3qy9mge5h/)
 ## Measure Architecture
 ### Type : Direct Measure
 
