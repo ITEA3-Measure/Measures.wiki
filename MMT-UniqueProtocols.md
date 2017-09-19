@@ -1,7 +1,7 @@
 ## Overview
 MMT has the capability of classify the flows depending on the protocol or application they carry. This plugin will compute the number of unique protocols detected by MMT, using the aggregation framework of MongoDB.
 
-[![MMT-diagram.png](https://s26.postimg.org/5bd43find/MMT-diagram.png)](https://postimg.org/image/7362yc205/)
+[![MMT-diagram-int-int-str.png](https://s26.postimg.org/6l60dn5pl/MMT-diagram-int-int-str.png)](https://postimg.org/image/nygasi10l/)
 ## Measure Architecture
 ### Type : Direct Measure
 
