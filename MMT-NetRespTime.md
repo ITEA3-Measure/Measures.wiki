@@ -1,7 +1,7 @@
 ## Overview
 This plugins computes the Network Response Time as computed by the MMT. This tool computes this value for each detected flow as the time (in milliseconds) between the first packet from client to server and its response from server to client, i.e. the RTT. The plugin will rely on the aggregation framework of MongoDB to compute the average Network Response Time of the flows in the last completed minute.
 
-[![MMT-diagram.png](https://s26.postimg.org/5bd43find/MMT-diagram.png)](https://postimg.org/image/7362yc205/)
+[![MMT-diagram-doub-doub.png](https://s26.postimg.org/5vimnjfs9/MMT-diagram-doub-doub.png)](https://postimg.org/image/3qy9mge5h/)
 ## Measure Architecture
 ### Type : Direct Measure
 
