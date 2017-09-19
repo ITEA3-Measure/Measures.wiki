@@ -1,7 +1,7 @@
 ## Overview
 This plugin will compute the number of downloaded packets as seen by MMT during the last completed minute. This tool computes this value for each detected flow, counting the number of both downloaded and uploaded packets on the flow. The plugin will rely on the aggregation framework of MongoDB to compute the total amount of downloaded packets in the flows present in the last minute.
 
-[![MMT-diagram.png](https://s26.postimg.org/5bd43find/MMT-diagram.png)](https://postimg.org/image/7362yc205/)
+[![MMT-diagram-int-int-int.png](https://s26.postimg.org/jdu4dkhbd/MMT-diagram-int-int-int.png)](https://postimg.org/image/rjc6bq5k5/)
 ## Measure Architecture
 ### Type : Direct Measure
 
