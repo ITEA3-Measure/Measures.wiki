@@ -1,3 +1,12 @@
+# Compilation
+Each one of the Measures here stored implement the SMM Interface available in [this link](https://github.com/ITEA3-Measure/SMMMeasureApi). In this sense, the API code has to be downloaded as well. To correctly compile any measure, please do:
+
+* Download the SMM Interface from [https://github.com/ITEA3-Measure/SMMMeasureApi](https://github.com/ITEA3-Measure/SMMMeasureApi).
+* Download the Measure to build.
+* Compile the SMM interface using Maven.
+* Compile the Measure to build using Maven.
+
+It is important to compile the SMM interface BEFORE compiling the measure, otherwise the API dependency will not be resolved correctly.
 
 # Template to be used
 [Documentation Template](https://github.com/ITEA3-Measure/Measures/wiki/TemplateMeasure)
