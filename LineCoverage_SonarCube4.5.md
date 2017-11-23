@@ -7,14 +7,10 @@ On a given line of code, Line coverage simply answers the following question: Ha
 ### Scope : SonarCube
 Value|Type|Default|Description
 -----|----|-------|-----------
-ServerURL|string||Url of the SonarCube  4.5 Server.
-Login|string||Login for the SonarCube  Server.
-Password|string||Password for the SonarCube  Server.
-ProjectKey|string||SonarCube project key. All collected measures will be apply to this specified project.
+ServerURL|string||
+Login|string||
+Password|string||
+ProjectKey|string||
 ### Data Model : Numeric
-Value|Type|Description
------|----|-----------
-postDate|date|Date of  measurement collect.
-value|double|Value of measurement.
 ### Algorithmes
 This metric is a proxy for the SonarCube 4.5 tool
