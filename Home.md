@@ -92,7 +92,6 @@ It is important to compile the SMM interface BEFORE compiling the measure, other
 1. [DailyGithubCommitCount](https://github.com/ITEA3-Measure/Measures/wiki/DailyGithubCommitCount)
 1. [DailySVNCommitCount](https://github.com/ITEA3-Measure/Measures/wiki/DailySVNCommitCount)
 
-
 # Metrics for the Implementation phase
 
 ### SonarCube Code Quality Metrics
@@ -189,6 +188,4 @@ It is important to compile the SMM interface BEFORE compiling the measure, other
 1. [MMT-SecurityIncidents](https://github.com/ITEA3-Measure/Measures/wiki/MMT-SecurityIncidents)
 1. [MMT-UniqueProtocols](https://github.com/ITEA3-Measure/Measures/wiki/MMT-UniqueProtocols)
 1. [MMT-UniqueUsers](https://github.com/ITEA3-Measure/Measures/wiki/MMT-UniqueUsers)
-
-
 
