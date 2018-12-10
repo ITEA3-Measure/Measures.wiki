@@ -1,6 +1,6 @@
 ## Overview
 Total number of Goals defined in the selected scope.
-(Modelio Measure : Measure apply to Modelio project by the intermediary on the MMT Tool (Hawk Server)).
+(Modelio Measure : Measure apply to Modelio project by the intermediary on the Hawk Server.
 
 
 ![MeasureDiagram](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/NumberOfGoals/MeasureDiagram.png)
