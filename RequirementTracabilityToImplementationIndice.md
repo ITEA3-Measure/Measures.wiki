@@ -1,6 +1,6 @@
 ## Overview
 The % of  requirement of tracing an implementation model.
-(Modelio Measure : Measure apply to Modelio project by the intermediary on the MMT Tool (Hawk Server)).
+(Modelio Measure : Measure apply to Modelio project by the intermediary on the  Hawk Server.
 
 
 ![MeasureDiagram](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/RequirementTracabilityToImplementationIndice/MeasureDiagram.png)
