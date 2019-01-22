@@ -1,5 +1,5 @@
 ## Overview
-Generic Archimate Metric. The measured value is defined by EOL query in the text field.
+Number of important elements. An element is considered important if its importance score is superior to a specified importance value.
 
 ![MeasureDiagram.png](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/archimate-number-of-important-elements/MeasureDiagram.png)
 ## Measure Architecture
@@ -12,6 +12,7 @@ serverUrl|string|http://localhost:8080/thrift/hawk/tuple|Hawk Server
 instanceName|string||Hawk running instance name
 repository|string|*|Repository containing the models to query. '*' indicates to query all repositories.
 defaultNamespaces|string|modelio://Modeliosoft.Archimate/1.0.03|Default name space to use in case model type name is present in multiple metamodels.
+importanceValue|string|20.0|minimum value of importance score to consider an element as important.
 
 
 ### Data Model
