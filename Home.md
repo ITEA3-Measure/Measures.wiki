@@ -194,4 +194,5 @@ It is important to compile the SMM interface BEFORE compiling the measure, other
 
 ### Metrics for Modelio Archimate Models By Hawk
 1. [ArchimateTextfieldDefinedMetricByHawk](https://github.com/ITEA3-Measure/Measures/wiki/ArchimateTextfieldDefinedMetricByHawk)
-
+1. [ArchimatePredefinedMetricByHawk](https://github.com/ITEA3-Measure/Measures/wiki/ArchimatePredefinedMetricByHawk)
+1. [ArchimateNumberOfImportantElementsByHawk](https://github.com/ITEA3-Measure/Measures/wiki/ArchimateNumberOfImportantElementsByHawk)
