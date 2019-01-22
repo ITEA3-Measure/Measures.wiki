@@ -193,6 +193,6 @@ It is important to compile the SMM interface BEFORE compiling the measure, other
 # Metrics for Enterprise Architecture 
 
 ### Metrics for Modelio Archimate Models By Hawk
-1. [ArchimateTextfieldDefinedMetricByHawk](https://github.com/ITEA3-Measure/Measures/wiki/ArchimateTextfieldDefinedMetricByHawk)
-1. [ArchimatePredefinedMetricByHawk](https://github.com/ITEA3-Measure/Measures/wiki/ArchimatePredefinedMetricByHawk)
-1. [ArchimateNumberOfImportantElementsByHawk](https://github.com/ITEA3-Measure/Measures/wiki/ArchimateNumberOfImportantElementsByHawk)
+1. [archimate-metrics-defined-by-textfield](https://github.com/ITEA3-Measure/Measures/wiki/ArchimateTextfieldDefinedMetricByHawk)
+1. [predefined-archimate-metrics](https://github.com/ITEA3-Measure/Measures/wiki/ArchimatePredefinedMetricByHawk)
+1. [archimate-number-of-important-elements](https://github.com/ITEA3-Measure/Measures/wiki/ArchimateNumberOfImportantElementsByHawk)
