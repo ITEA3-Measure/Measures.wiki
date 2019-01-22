@@ -1,7 +1,7 @@
 ## Overview
 Generic Archimate Metric. The measured value is defined by EOL query in the text field.
 
-![MeasureDiagram1.png](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/archimate-number-of-important-elements/MeasureDiagram.png)
+![MeasureDiagram.png](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/archimate-number-of-important-elements/MeasureDiagram.png)
 ## Measure Architecture
 ### Type : Direct Measure
 
