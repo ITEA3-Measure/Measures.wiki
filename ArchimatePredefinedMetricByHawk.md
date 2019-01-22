@@ -18,7 +18,7 @@ defaultNamespaces|string|modelio://Modeliosoft.Archimate/1.0.03|Default name spa
 
 Value|Type|Description
 -----|----|-----------
-value|Integer| Description
+value|Double| Description
 
 
 ## Algorithms
