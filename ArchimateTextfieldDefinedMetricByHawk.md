@@ -19,7 +19,7 @@ queryField|string|return Concept.latest.all.size;|One line EOL query
 
 Value|Type|Description
 -----|----|-----------
-value|Integer| Description
+value|Double| Description
 
 
 ## Algorithms
