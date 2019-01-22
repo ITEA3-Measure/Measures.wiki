@@ -14,13 +14,6 @@ repository|string|*|Repository containing the models to query. '*' indicates to 
 defaultNamespaces|string|modelio://Modeliosoft.Archimate/1.0.03|Default name space to use in case model type name is present in multiple metamodels.
 
 
-### Dependency
-
-Required Measure|Role|Description
------|----|-----------
-Measure |role| description of the dependency
-
-
 ### Data Model
 
 Value|Type|Description
