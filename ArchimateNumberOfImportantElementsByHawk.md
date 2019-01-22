@@ -8,7 +8,11 @@ Generic Archimate Metric. The measured value is defined by EOL query in the text
 ### Scope
 Value|Type|Default|Description
 -----|----|-------|----
-Property1 |Integer|10 |Description of the property
+serverUrl|string|http://localhost:8080/thrift/hawk/tuple|Hawk Server
+instanceName|string||Hawk running instance name
+repository|string|*|Repository containing the models to query. '*' indicates to query all repositories.
+defaultNamespaces|string|modelio://Modeliosoft.Archimate/1.0.03|Default name space to use in case model type name is present in multiple metamodels.
+
 
 ### Dependency
 
@@ -25,5 +29,6 @@ value|Integer| Description
 
 
 ## Algorithms
-Description of algorithms used to calculate the measure. Must be filled for non-legacy measures
+This metric is a proxy for the Hawk tool
+
 
