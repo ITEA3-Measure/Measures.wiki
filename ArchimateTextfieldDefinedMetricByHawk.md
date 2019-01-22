@@ -1,7 +1,7 @@
 ## Overview
 Generic Archimate Metric. The measured value is defined by EOL query in the text field.Example of EOL query: Ex: return Concept.latest.all.size;
 
-![MeasureDiagram1.png](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/ArchimateTextfieldDefinedMetricByHawk/MeasureDiagram.png)
+![MeasureDiagram.png](https://raw.githubusercontent.com/ITEA3-Measure/Measures/master/archimate-metrics-defined-by-textfield/MeasureDiagram.png)
 ## Measure Architecture
 ### Type : Direct Measure
 
